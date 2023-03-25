@@ -1,6 +1,6 @@
 ## **What is a catalyst?**
 The Catalyst is the item you use to apply Perpetual on your items.\
-By default this is set to be `minecraft:nether_star`.\
+By default this is set to be `minecraft:nether_star`\
 Any item with the `perpetual_durability:perpetual` tag will be a valid catalyst.
 
 There are a couple ways of changing adding/removing the `perpetual` tag:
