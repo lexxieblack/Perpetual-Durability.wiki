@@ -4,8 +4,8 @@ By default this is set to be `minecraft:nether_star`.\
 Any item with the `perpetual_durability:perpetual` tag will be a valid catalyst.
 
 There are a couple ways of changing adding/removing the `perpetual` tag:
-* [Data Packs]()
-* [KubeJS]()
+* [Data Packs](https://github.com/ladylexxie/Perpetual-Durability/wiki/Changing-The-Catalyst#data-packs)
+* [KubeJS](https://github.com/ladylexxie/Perpetual-Durability/wiki/Changing-The-Catalyst#kubejs)
 
 ***
 
